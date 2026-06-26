@@ -1,0 +1,79 @@
+input:focus {
+  outline: none;
+}
+
+.dot1,
+.dot2,
+.dot3 {
+  animation: dot 1s ease-in-out infinite;
+}
+
+.dot2 {
+  animation-delay: 0.1s;
+}
+
+.dot3 {
+  animation-delay: 0.2s;
+}
+
+.aiMessage {
+  animation: aiMessage 1s ease-in-out forwards;
+}
+
+.aiThinking {
+  opacity: 0;
+  animation-delay: 0.5s;
+}
+
+.userMessage {
+  animation: userMessage 1s ease-in-out;
+}
+
+.fadeOut {
+  animation: fadeOut 0.5s forwards ease-in-out;
+}
+
+@keyframes dot {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-2px);
+  }
+}
+
+@keyframes aiMessage {
+  0% {
+    opacity: 0%;
+    transform: translateX(50px);
+  }
+
+  100% {
+    opacity: 100%;
+    transform: translateX(0);
+  }
+}
+
+@keyframes userMessage {
+  0% {
+    opacity: 0%;
+    transform: translateX(-50px);
+  }
+
+  100% {
+    opacity: 100%;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeOut {
+  0% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+  }
+}
