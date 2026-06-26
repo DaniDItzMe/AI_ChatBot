@@ -3,14 +3,12 @@ import Header from "../components/Header.jsx";
 
 export default function DefaultLayout() {
   return (
-    <>
-      <div className="d-flex flex-column" style={{ minHeight: "100vh" }}>
-        <Header />
+    <div className="d-flex flex-column vh-100">
+      <Header />
 
-        <main className="container py-5 flex-grow-1 d-flex flex-column">
-          <Outlet />
-        </main>
-      </div>
-    </>
+      <main className="container py-5 flex-grow-1 d-flex flex-column overflow-hidden">
+        <Outlet />
+      </main>
+    </div>
   );
 }

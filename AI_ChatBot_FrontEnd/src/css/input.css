@@ -2,6 +2,73 @@ input:focus {
   outline: none;
 }
 
+input:disabled {
+  background: none;
+}
+
+/*---------------------------------CHAT SCROLL BAR AND FADE-------------------------------------*/
+.chat-fade-top,
+.chat-fade-bottom {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 40px;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.chat-fade-top {
+  top: 0;
+  background: linear-gradient(to bottom, white 0%, rgba(255, 255, 255, 0) 100%);
+}
+
+.chat-fade-bottom {
+  bottom: 0;
+  background: linear-gradient(to top, white 0%, rgba(255, 255, 255, 0) 100%);
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.aiMessage span p {
+  margin: 0;
+}
+
+/*---------------------------------AI TABLES-------------------------------------*/
+/* Applica uno stile moderno alle tabelle generate dall'AI nella chat */
+.aiMessage table {
+  width: 100%;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  border-collapse: collapse;
+  vertical-align: top;
+}
+
+.aiMessage th,
+.aiMessage td {
+  padding: 0.6rem;
+  border-bottom: 1px solid #b6b8ba; /* Linea divisoria sottile */
+  text-align: left;
+}
+
+.aiMessage th {
+  background-color: #f8f9fa; /* Sfondo leggermente grigio per l'intestazione */
+  font-weight: bold;
+}
+
+/* Evita che le tabelle troppo larghe rompano il layout sui telefoni */
+/* .aiMessage {
+  overflow-x: auto;
+} */
+
+/*---------------------------------DOTS-------------------------------------*/
+
 .dot1,
 .dot2,
 .dot3 {
