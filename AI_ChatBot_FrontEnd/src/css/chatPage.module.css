@@ -1,0 +1,21 @@
+.fadeIn {
+  opacity: 0;
+  transform: translateY(200px);
+  animation: fadeIn 1.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.subTitle {
+  animation-delay: 0.3s;
+}
+
+@keyframes fadeIn {
+  0% {
+    transform: translateY(200px);
+    opacity: 0;
+  }
+
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}

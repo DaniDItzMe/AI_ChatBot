@@ -1,0 +1,33 @@
+.textAnimation {
+  opacity: 0;
+  transform: translateY(100vh);
+  animation: textAnimation 1.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.subTitle {
+  animation-delay: 0.3s;
+}
+
+.btn {
+  animation-delay: 0.6s;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: white;
+  /* border: 2px solid black; */
+  color: black;
+  /* transition: 0.5s; */
+}
+
+@keyframes textAnimation {
+  0% {
+    opacity: 0;
+    transform: translateY(100vh);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
